@@ -1,7 +1,4 @@
-[package]
-name = "aura-guard-rust-daemon"
-version = "0.1.0"
-edition = "2021"
-
-[dependencies]
-chrono = "0.4.19"
+[package] 
+name = "aura-guard-rust-daemon" 
+version = "0.1.0" 
+edition = "2021" 
